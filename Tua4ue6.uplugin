@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.0.0",
+	"FriendlyName": "Tsubasamusu Unreal Assist for UE6",
+	"Description": "An Unreal Editor extension plugin that adds features I personally want in UE6, as well as features I've seen on social media that people want.",
+	"Category": "Editor",
+	"CreatedBy": "tsubasamusu",
+	"CreatedByURL": "https://tsubasamusu.com",
+	"DocsURL": "https://github.com/tsubasamusu/tua4ue6",
+	"MarketplaceURL": "",
+	"SupportURL": "https://tsubasamusu.com",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": true,
+	"NoRedist": true,
+	"Installed": false,
+	"EnabledByDefault": false,
+	"Plugins": [
+	],
+	"Modules": [
+		{
+			"Name": "TsubasamusuCommon",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
